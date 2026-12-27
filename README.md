@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="fullStackProject — Enquiry forms and MERN CRUD">
+</p>
+
 # 🚀 fullStackProject
 
 <p align="center">
